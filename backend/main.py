@@ -6,6 +6,9 @@ import requests
 import json
 import os
 
+import llm
+import retriever
+
 app = FastAPI(
     title="Government Scheme Eligibility Engine",
     description="NLP + RAG powered engine to find eligible government schemes",
@@ -210,6 +213,17 @@ def extract_intent(query: str) -> dict:
     return intent
 
 
+# ── Retrieval ─────────────────────────────────────────────────────────────────
+def combined_search(texts: list, state: Optional[str], k: int = 8) -> list:
+    """Search each text separately, then combine the rankings (reciprocal rank fusion)."""
+    scores, found = {}, {}
+    for text in texts:
+        for rank, s in enumerate(retriever.search(text, state=state, k=20), 1):
+            scores[s["id"]] = scores.get(s["id"], 0) + 1 / (60 + rank)
+            found[s["id"]] = s
+    return [found[i] for i in sorted(scores, key=scores.get, reverse=True)[:k]]
+
+
 # ── Pydantic Models ───────────────────────────────────────────────────────────
 class FormQuery(BaseModel):
     age: int = Field(..., ge=0, le=120)
@@ -261,35 +275,36 @@ def get_schemes_form(data: FormQuery):
 
 @app.post("/schemes/nlp")
 def get_schemes_nlp(data: NLPQuery):
-    """
-    Extracts intent from natural language, then calls real myscheme API.
-    """
+    """RAG: rewrite query -> BM25 retrieval (combined rankings) -> LLM answer with citations."""
     intent = extract_intent(data.query)
 
-    # Build filters from intent
-    filters = []
-    if intent["state"]:
-        state_val = STATE_FILTER_MAP.get(intent["state"])
-        if state_val:
-            filters.append({"identifier": "beneficiaryState", "value": state_val})
+    texts = [data.query]
+    try:
+        texts.append(llm.rewrite(data.query))
+    except Exception as e:
+        print(f"LLM rewrite failed: {e}")
 
-    if intent["occupations"]:
-        occ = intent["occupations"][0]
-        if occ == "student":
-            filters.append({"identifier": "isStudent", "value": "true"})
-        else:
-            occ_val = OCCUPATION_FILTER_MAP.get(occ)
-            if occ_val:
-                filters.append({"identifier": "occupation", "value": occ_val})
+    schemes = combined_search(texts, intent["state"], k=8)
 
-    keyword = intent["keyword"] or (intent["occupations"][0] if intent["occupations"] else "")
-    schemes = fetch_from_myscheme(keyword=keyword, filters=filters, size=8)
+    # No state named: show Central schemes first
+    if not intent["state"]:
+        schemes.sort(key=lambda s: s["level"] != "Central")
+
+    answer, bad_citations = None, []
+    if schemes:
+        try:
+            answer, bad_citations = llm.answer(data.query, schemes)
+        except Exception as e:
+            print(f"LLM answer failed: {e}")
+    if bad_citations:  # cites a scheme that was never retrieved
+        answer = None
 
     return {
         "count": len(schemes),
         "mode": "nlp",
         "query": data.query,
         "extracted_intent": intent,
+        "answer": answer,
         "schemes": schemes
     }
 
@@ -299,6 +314,6 @@ def dataset_info():
     full_json = os.path.join(os.path.dirname(__file__), "schemes_full.json")
     count = 0
     if os.path.exists(full_json):
-        with open(full_json) as f:
+        with open(full_json, encoding="utf-8") as f:
             count = len(json.load(f))
     return {"total_local_schemes": count, "source": "myscheme.gov.in live API", "api_version": "v6"}
