@@ -234,6 +234,9 @@ export default function App() {
 
         {results && (
           <div>
+            {results.answer && (
+              <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.6 }}>{results.answer}</p>
+            )}
             <div style={styles.resultsHeader}>
               <span style={styles.resultsCount}>{results.count} scheme{results.count !== 1 ? "s" : ""} found</span>
               {results.count === 0 && <span style={styles.noResults}>No matching schemes. Try different values.</span>}

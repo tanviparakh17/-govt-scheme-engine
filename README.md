@@ -13,13 +13,13 @@
 
 ---
 
-## 📌 Problem
+## Problem
 
 Most Indian citizens miss out on government benefits simply because they don't know which schemes they qualify for. With 4700+ schemes across agriculture, education, health, housing, and more — it's impossible to manually search through all of them.
 
 ---
 
-## ✅ Solution
+## Solution
 
 A smart web app where you either:
 
@@ -32,7 +32,7 @@ The system understands your query, extracts intent, and returns the most relevan
 
 ---
 
-## 🎥 Demo
+## Demo
 
 | Form Mode | NLP Mode |
 |-----------|----------|
@@ -42,34 +42,33 @@ The system understands your query, extracts intent, and returns the most relevan
 
 ---
 
-## 🏗️ Architecture
+##  Architecture (plain-English mode)
 
-```
-User Input (Form / Natural Language)
-            ↓
-    Intent Extraction
-    (regex + keyword maps)
-            ↓
-    Extracts: occupation, state,
-    age, income, caste, category
-            ↓
-    myscheme.gov.in Live API
-    (with occupation + state filters)
-            ↓
-    RAG Scoring Pipeline
-    Retrieve → Filter → Rank
-            ↓
-    Top K Relevant Schemes
-```
+Question → LLM query rewrite → BM25 retrieval over 4,700 schemes + state filter → LLM answer citing only retrieved schemes → answers citing unknown numbers are dropped.
+
+Form mode calls the myscheme.gov.in API with state and occupation filters. It does not use the LLM, and does not yet filter by age or income.
+
+## Evaluation
+
+
+`cd backend && python eval.py` (40 hand-written questions, including Hinglish)
+
+| Retriever | hit@5 | MRR |
+|---|---|---|
+| Keyword scoring | 11/40 | 0.21 |
+| BM25 | 21/40 | 0.45 |
+| BM25 + LLM rewrite (rank fusion) | 28/40 | 0.52 |
+
+The prompts and retrieval were tuned on these same 40 questions, so the score on new queries may be lower.
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
 | Backend | Python + FastAPI |
-| NLP Engine | Custom RAG (no paid APIs) |
+| NLP Engine | BM25 retrieval + LLM (gpt-oss-20b on Groq) |
 | Data Source | myscheme.gov.in API (4700+ schemes) |
 | Frontend | React + Vite |
 | Backend Deploy | Render (Free) |
@@ -77,7 +76,7 @@ User Input (Form / Natural Language)
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 govt-scheme-engine/
@@ -97,7 +96,7 @@ govt-scheme-engine/
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### Backend
 
@@ -129,7 +128,7 @@ Frontend runs at → `http://localhost:5173`
 
 ---
 
-## 🌐 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -159,26 +158,7 @@ POST /schemes/nlp
 
 ---
 
-## 🧠 How the RAG Works
-
-**Step 1 — Intent Extraction**
-Parses natural language using regex + keyword maps to extract:
-- Occupation (farmer, student, artisan, labour...)
-- State (Maharashtra, Delhi, Karnataka...)
-- Age, Income, Caste
-- Category (education, health, agriculture...)
-
-**Step 2 — Filter**
-Passes occupation + state as real API filters to myscheme.gov.in — so results are always accurate and state-specific.
-
-**Step 3 — Rank**
-Scores each result based on keyword overlap, tag matching, and relevance — returns top K sorted by score.
-
-This is the exact architecture used in production RAG systems — without LangChain, without OpenAI, pure Python.
-
----
-
-## 💡 Challenges Faced
+## Challenges Faced
 
 - **Government API blocking** — myscheme.gov.in blocked direct requests. Cracked it by inspecting browser network headers and finding the hidden `x-api-key`
 - **4700+ scheme collection** — Built a 65-keyword sweep script to collect schemes across every category and deduplicate by ID
@@ -188,7 +168,7 @@ This is the exact architecture used in production RAG systems — without LangCh
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 - **Source:** [myscheme.gov.in](https://www.myscheme.gov.in) — Official Government of India portal
 - **Total Schemes:** 4700+ unique schemes
@@ -198,7 +178,7 @@ This is the exact architecture used in production RAG systems — without LangCh
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] Multilingual support (Hindi queries)
 - [ ] Semantic search using sentence-transformers + FAISS
@@ -208,13 +188,13 @@ This is the exact architecture used in production RAG systems — without LangCh
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Tanvi Parakh**  
 [GitHub](https://github.com/tanviparakh17) · [LinkedIn](https://linkedin.com/in/tanviparakh17)
 
 ---
 
-## ⭐ If this helped you, give it a star!
+##  If this helped you, give it a star!
 
 This project was built to help Indian citizens discover government schemes they're entitled to but never knew about.
