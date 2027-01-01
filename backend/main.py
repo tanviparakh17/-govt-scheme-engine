@@ -294,3 +294,14 @@ def get_schemes_nlp(data: NLPQuery):
         "answer": None,
         "schemes": schemes,
     }
+
+
+
+@app.get("/schemes/info")
+def dataset_info():
+    full_json = os.path.join(os.path.dirname(__file__), "schemes_full.json")
+    count = 0
+    if os.path.exists(full_json):
+        with open(full_json, encoding="utf-8") as f:
+            count = len(json.load(f))
+    return {"total_local_schemes": count, "source": "myscheme.gov.in live API", "api_version": "v6"}
