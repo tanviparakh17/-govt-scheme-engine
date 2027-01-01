@@ -34,8 +34,12 @@ def answer(query, schemes, state=None):
         state_rule = ("The question names no state. List Central schemes first, name the state for each "
                       "State scheme, and ask which state the user lives in. ")
     text = chat(
-        "Answer using ONLY the numbered schemes. Cite each claim like [2]. The text has no full "
-        "eligibility rules, so say 'may be relevant', never 'you are eligible'. If none fit, say so. "
+        "Answer using ONLY the numbered schemes. Cite each claim like [2]. "
+        "Write plain text only: no markdown, no asterisks, no bold, no bullet symbols. "
+        "Put each scheme on its own line starting with its name, then a short sentence. "
+        "Talk only about the numbered schemes. Do not say that other schemes do not exist or do not match. "
+        "The text has no full eligibility rules, so say 'may be relevant', never 'you are eligible'. "
+        "If none fit, say so. "
         + state_rule +
         "Mention limits like women only or BPL only. Under 150 words, in the user's language.",
         f"Question: {query}\n\nSchemes:\n{context}")

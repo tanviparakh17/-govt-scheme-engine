@@ -13,7 +13,7 @@ const STATES = [
   "Gujarat", "Rajasthan", "West Bengal", "Madhya Pradesh", "Andhra Pradesh",
   "Telangana", "Kerala", "Punjab", "Haryana", "Bihar", "Odisha",
   "Jharkhand", "Assam", "Uttarakhand", "Himachal Pradesh"
-];
+]
 
 const CATEGORY_COLORS = {
   education: "#3B82F6",
@@ -234,8 +234,17 @@ export default function App() {
 
         {results && (
           <div>
-            {results.answer && (
-              <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.6 }}>{results.answer}</p>
+          {results.answer && (
+              <div style={{ marginBottom: 24 }}>
+                <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.6, margin: 0 }}>
+                  {results.answer
+                    .replace(/\*\*/g, "")
+                    .replace(/^\s*[-•]\s+/gm, "")}
+                </p>
+                <p style={{ fontSize: 12, color: "#6b7280", marginTop: 8 }}>
+                  Ye relevant schemes dikhata hai, eligibility nahi. Final details myscheme.gov.in par check karein.
+                </p>
+              </div>
             )}
             <div style={styles.resultsHeader}>
               <span style={styles.resultsCount}>{results.count} scheme{results.count !== 1 ? "s" : ""} found</span>
