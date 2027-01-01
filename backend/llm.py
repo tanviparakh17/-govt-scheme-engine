@@ -24,15 +24,20 @@ def chat(system, user):
 def rewrite(query):
     return chat(REWRITE_PROMPT, query)
 
-def answer(query, schemes):
+def answer(query, schemes, state=None):
     context = "\n".join(f"[{n}] {s['name']} ({s['state']}): {s['description'].strip()}"
                         for n, s in enumerate(schemes, 1))
+    if state:
+        state_rule = (f"The user lives in {state}. Do not ask which state they live in. "
+                      f"Treat {state} schemes and Central schemes as relevant. ")
+    else:
+        state_rule = ("The question names no state. List Central schemes first, name the state for each "
+                      "State scheme, and ask which state the user lives in. ")
     text = chat(
         "Answer using ONLY the numbered schemes. Cite each claim like [2]. The text has no full "
         "eligibility rules, so say 'may be relevant', never 'you are eligible'. If none fit, say so. "
-        "If the question names no state, list Central schemes first, name the state for each "
-        "State scheme, and ask which state the user lives in. Mention limits like women only or BPL only. "
-        "Under 150 words, in the user's language.",
+        + state_rule +
+        "Mention limits like women only or BPL only. Under 150 words, in the user's language.",
         f"Question: {query}\n\nSchemes:\n{context}")
     cited = {int(n) for n in re.findall(r"\[(\d+)\]", text)}
     return text, sorted(n for n in cited if not 1 <= n <= len(schemes))

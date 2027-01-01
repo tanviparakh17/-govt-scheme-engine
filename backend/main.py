@@ -293,10 +293,12 @@ def get_schemes_nlp(data: NLPQuery):
     answer, bad_citations = None, []
     if schemes:
         try:
-            answer, bad_citations = llm.answer(data.query, schemes)
+            answer, bad_citations = llm.answer(data.query, schemes, intent["state"])
         except Exception as e:
             print(f"LLM answer failed: {e}")
+
     if bad_citations:  # cites a scheme that was never retrieved
+        print(f"Bad citations {bad_citations}, answer dropped")
         answer = None
 
     return {
@@ -307,13 +309,3 @@ def get_schemes_nlp(data: NLPQuery):
         "answer": answer,
         "schemes": schemes
     }
-
-
-@app.get("/schemes/info")
-def dataset_info():
-    full_json = os.path.join(os.path.dirname(__file__), "schemes_full.json")
-    count = 0
-    if os.path.exists(full_json):
-        with open(full_json, encoding="utf-8") as f:
-            count = len(json.load(f))
-    return {"total_local_schemes": count, "source": "myscheme.gov.in live API", "api_version": "v6"}
