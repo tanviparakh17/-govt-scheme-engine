@@ -1,4 +1,4 @@
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from typing import Optional
@@ -30,7 +30,7 @@ MYSCHEME_HEADERS = {
     "origin": "https://www.myscheme.gov.in",
     "referer": "https://www.myscheme.gov.in/",
     "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/148.0.0.0 Safari/537.36",
-    "x-api-key": "tYTy5eEhlu9rFjyxuCr7ra7ACp4dv1RH8gWuHTDc",
+    "x-api-key": os.getenv("MYSCHEME_API_KEY", ""),
 }
 
 # Occupation → myscheme filter values
@@ -214,7 +214,7 @@ def extract_intent(query: str) -> dict:
 
 
 # ── Retrieval ─────────────────────────────────────────────────────────────────
-def combined_search(texts: list, state: Optional[str], k: int = 8) -> list:
+def combined_search(texts: list, state: Optional[str], k: int = 5) -> list:
     """Search each text separately, then combine the rankings (reciprocal rank fusion)."""
     scores, found = {}, {}
     for text in texts:
@@ -275,7 +275,7 @@ def get_schemes_form(data: FormQuery):
 
 @app.post("/schemes/nlp")
 def get_schemes_nlp(data: NLPQuery):
-    """RAG: rewrite query -> BM25 retrieval (combined rankings) -> LLM answer with citations."""
+    """Query -> LLM rewrite (optional) -> BM25 with synonyms, combined rankings, top 5."""
     intent = extract_intent(data.query)
 
     texts = [data.query]
@@ -286,26 +286,11 @@ def get_schemes_nlp(data: NLPQuery):
 
     schemes = combined_search(texts, intent["state"], k=5)
 
-    # No state named: show Central schemes first
-    if not intent["state"]:
-        schemes.sort(key=lambda s: s["level"] != "Central")
-
-    answer, bad_citations = None, []
-    if schemes:
-        try:
-            answer, bad_citations = llm.answer(data.query, schemes, intent["state"])
-        except Exception as e:
-            print(f"LLM answer failed: {e}")
-
-    if bad_citations:  # cites a scheme that was never retrieved
-        print(f"Bad citations {bad_citations}, answer dropped")
-        answer = None
-
     return {
         "count": len(schemes),
         "mode": "nlp",
         "query": data.query,
         "extracted_intent": intent,
-        "answer": answer,
-        "schemes": schemes
+        "answer": None,
+        "schemes": schemes,
     }
