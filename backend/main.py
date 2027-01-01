@@ -284,7 +284,7 @@ def get_schemes_nlp(data: NLPQuery):
     except Exception as e:
         print(f"LLM rewrite failed: {e}")
 
-    schemes = combined_search(texts, intent["state"], k=8)
+    schemes = combined_search(texts, intent["state"], k=5)
 
     # No state named: show Central schemes first
     if not intent["state"]:
