@@ -1,0 +1,1974 @@
+[
+  {
+    "n": 1,
+    "query": "1. Main Nagpur ke paas gaon ka chhota kisan hoon, do gaay aur ek tractor lena chahta hoon, kya mujhe koi sarkaari madad mil sakti hai?",
+    "intent": {
+      "occupations": [
+        "farmer"
+      ],
+      "state": "Maharashtra",
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "nagpur",
+        "paas",
+        "gaon",
+        "chhota",
+        "kisan",
+        "hoon",
+        "gaay",
+        "tractor",
+        "lena",
+        "chahta",
+        "hoon",
+        "mujhe",
+        "sarkaari",
+        "madad",
+        "sakti"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "yqG-F5gBXu-iUKXqYnZ5",
+        "name": "Providing Mini Tractor and its Sub Parts to the Self Help Group of Scheduled Castes",
+        "category": "Business & Entrepreneurship",
+        "ministry": "",
+        "description": "The \"Providing Mini tractor and its sub parts to the Self Help Group of Scheduled Castes\" is a scheme by the Govt. of Maharashtra. This scheme aims to improve the financial condition of the scheduled castes and Nav-Buddhists Self Help Group.",
+        "benefits": "The \"Providing Mini tractor and its sub parts to the Self Help Group of Scheduled Castes\" is a scheme by the Govt. of Maharashtra. This scheme aims to improve the financial condition of the scheduled castes and Nav-Buddhists Self Help Group.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scheduled Caste",
+          "SHG",
+          "Social Welfare",
+          "Self Help Group",
+          "Subsidy",
+          "SC",
+          "Tractor"
+        ],
+        "state": "Maharashtra",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmtaispttshgosc",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "5sa0F5gB0AGc0F0iEDPB",
+        "name": "Kisan Credit Card",
+        "category": "Agriculture,Rural & Environment",
+        "ministry": "Ministry Of Agriculture and Farmers Welfare",
+        "description": "The Kisan Credit Card (KCC) scheme was introduced in 1998 for issue of Kisan Credit Cards to farmers on the basis of their holdings for uniform adoption by the banks so that farmers may use them to readily purchase agriculture inputs and draw cash for their production needs. ",
+        "benefits": "The Kisan Credit Card (KCC) scheme was introduced in 1998 for issue of Kisan Credit Cards to farmers on the basis of their holdings for uniform adoption by the banks so that farmers may use them to readily purchase agriculture inputs and draw cash for their production needs. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Kisan",
+          "Credit Card"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/kcc",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "5ca0F5gB0AGc0F0iEDNR",
+        "name": "Scheme Of Assistance To Disabled Persons For Purchase/Fitting Of Aids/Appliances",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "The main objective of the Scheme is to assist needy disabled persons in procuring durable, sophisticated, scientifically manufactured, modern, standard aids and appliances that can promote their physical, social and psychological rehabilitation by reducing the effect of disabilities.",
+        "benefits": "The main objective of the Scheme is to assist needy disabled persons in procuring durable, sophisticated, scientifically manufactured, modern, standard aids and appliances that can promote their physical, social and psychological rehabilitation by reducing the effect of disabilities.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Aids And Appliances",
+          "Social Welfare",
+          "PwD",
+          "Person With Disability"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sadppfaa",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "kxiR9pwB5uF80_MGNmL_",
+        "name": "National Agriculture Insurance Scheme",
+        "category": "Agriculture,Rural & Environment",
+        "ministry": "Ministry Of Agriculture and Farmers Welfare",
+        "description": "The National Agriculture Insurance Scheme (NAIS) was introduced by the Government of India to provide comprehensive insurance coverage and financial support to farmers against crop losses due to natural calamities, pests, and diseases.",
+        "benefits": "The National Agriculture Insurance Scheme (NAIS) was introduced by the Government of India to provide comprehensive insurance coverage and financial support to farmers against crop losses due to natural calamities, pests, and diseases.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Farmers",
+          "Crop Insurance",
+          "Agriculture Subsidy",
+          "Natural Disaster Coverage"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/nai",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "KcftGp4B0AGc0F0iIBBq",
+        "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+        "category": "Agriculture,Rural & Environment",
+        "ministry": "Ministry Of Agriculture and Farmers Welfare",
+        "description": "With a view to provide income support to all landholding farmers’ families in the country, having cultivable land, the Central Government has implemented a Central Sector Scheme, namely, “Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)”. ",
+        "benefits": "With a view to provide income support to all landholding farmers’ families in the country, having cultivable land, the Central Government has implemented a Central Sector Scheme, namely, “Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)”. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Farmers",
+          "Income Support",
+          "Agricultural Inputs",
+          "Kisan",
+          "Agriculture"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pm-kisan",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "query": "2. यार, मैं मध्य प्रदेश के एक गाँव में खेती करता हूँ और साथ में मुर्गी पालन शुरू करना चाहता हूँ, क्या मुझे शेड और दाने के लिए कोई आर्थिक मदद मिल पाएगी?",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": []
+    },
+    "schemes": [
+      {
+        "id": "r8djdJwB0AGc0F0ivQPN",
+        "name": "Swachh Bharat Mission – Urban 2.0",
+        "category": "Utility & Sanitation",
+        "ministry": "Ministry Of Housing & Urban Affairs",
+        "description": "A sanitation scheme for the construction of Individual Household Latrines (IHHL) for urban households.",
+        "benefits": "A sanitation scheme for the construction of Individual Household Latrines (IHHL) for urban households.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Toilet",
+          "Sanitation"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sbm-u",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "OKHAF5gBXu-iUKXqcXcp",
+        "name": "National Livestock Mission: Establishment of Entrepreneurship for Breed Development of Rural Poultry",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry of Fisheries,Animal Husbandry and Dairying",
+        "description": "The scheme aims to promote entrepreneurship in rural poultry farming. Through this scheme, a 50% capital subsidy is provided for establishing Parent Farms, Rural Hatcheries, and Brooder cum Mother Units.",
+        "benefits": "The scheme aims to promote entrepreneurship in rural poultry farming. Through this scheme, a 50% capital subsidy is provided for establishing Parent Farms, Rural Hatcheries, and Brooder cum Mother Units.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Rural Poultry",
+          "Poultry Farming",
+          "Entrepreneurship",
+          "Brooder Cum Mother Unit",
+          "Parent Farm",
+          "Rural Hatchery",
+          "Subsidy"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/eebdrp",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "MKK4XZ4BXu-iUKXqj1YI",
+        "name": "Micro Finance Scheme of NMDFC",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Minority Affairs",
+        "description": "Under the scheme, an amount of Rs. 1 lakh under credit Line-1 & upto  Rs. 1.5 lakh under Credit Line-2 is extended to each member of SHG (belong to Minority communities) at interest rate of 7% & 10% respectively.  Concession of 2% is extended to women beneficiaries under Credit Line-2.",
+        "benefits": "Under the scheme, an amount of Rs. 1 lakh under credit Line-1 & upto  Rs. 1.5 lakh under Credit Line-2 is extended to each member of SHG (belong to Minority communities) at interest rate of 7% & 10% respectively.  Concession of 2% is extended to women beneficiaries under Credit Line-2.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Micro Finance Scheme Of NMDFC"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mfs-nmdfc",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "f6HmF5gBXu-iUKXq33ha",
+        "name": "Sub-mission on Breed Development of Livestock and Poultry",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry of Fisheries,Animal Husbandry and Dairying",
+        "description": "The Department of Animal Husbandry & Dairying introduced the National Livestock Mission as umbrella scheme. The \"Sub-mission on Breed Development of Livestock and Poultry\" is the realigned National Livestock Mission, which is the scheme's sub-mission.",
+        "benefits": "The Department of Animal Husbandry & Dairying introduced the National Livestock Mission as umbrella scheme. The \"Sub-mission on Breed Development of Livestock and Poultry\" is the realigned National Livestock Mission, which is the scheme's sub-mission.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Rural",
+          "Poultry",
+          "Farming",
+          "Livestock"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/smbdlp",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "CKJ3hZ0BXu-iUKXqA1Am",
+        "name": "Pradhan Mantri Ujjwala Yojana 2.0",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Petroleum and Natural Gas",
+        "description": "Ministry of Petroleum and Natural Gas (MOPNG), introduced the ‘\"Pradhan Mantri Ujjawala Yojana 2.0\" in India. The Pradhan Mantri Ujjawala Yojana (PMUY) is a scheme launched by the Government of India in 2016 to provide free LPG (liquefied petroleum gas) connections to women from below-poverty-line.",
+        "benefits": "Ministry of Petroleum and Natural Gas (MOPNG), introduced the ‘\"Pradhan Mantri Ujjawala Yojana 2.0\" in India. The Pradhan Mantri Ujjawala Yojana (PMUY) is a scheme launched by the Government of India in 2016 to provide free LPG (liquefied petroleum gas) connections to women from below-poverty-line.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "LPG",
+          "Cooking Fuel",
+          "Household",
+          "Women"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmuy2",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "query": "3. Main UP mein B.Sc. final year mein hoon aur hostel + exam fees bharne ke liye koi support chahiye, kaise milega?",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "mein",
+        "final",
+        "year",
+        "mein",
+        "hoon",
+        "hostel",
+        "exam",
+        "fees",
+        "bharne",
+        "liye",
+        "support",
+        "chahiye",
+        "kaise",
+        "milega"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "ThdNJJoB5uF80_MGaJXV",
+        "name": "Dr. A.N. Mukhopadhyay Gold Medal Award (B.Sc. Agriculture - Final Year Student)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to encourage meritorious students pursuing a B.Sc. Agriculture course in their final year of study, thereby recognizing their academic excellence and providing financial support to reduce their burden.",
+        "benefits": "The scheme aims to encourage meritorious students pursuing a B.Sc. Agriculture course in their final year of study, thereby recognizing their academic excellence and providing financial support to reduce their burden.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Award",
+          "BSc Agriculture",
+          "Gold Medal"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/anmukhopadhyayuk",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "KKLpCZ0BXu-iUKXq6022",
+        "name": "Merit·cum·Means Scholarships For Under Graduate Studies In Various Branches Of Agriculture And Animal Science Subjects",
+        "category": "Education & Learning",
+        "ministry": "Ministry Of Agriculture and Farmers Welfare",
+        "description": "The scheme of \"Merit·cum·Means Scholarships For Under Graduate Studies In Various Branches Of Agriculture And Animal Science Subjects\" was introduced by ICAR with a view to attracting meritorious undergraduate students to prosecute their studies up to graduation level.",
+        "benefits": "The scheme of \"Merit·cum·Means Scholarships For Under Graduate Studies In Various Branches Of Agriculture And Animal Science Subjects\" was introduced by ICAR with a view to attracting meritorious undergraduate students to prosecute their studies up to graduation level.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scholarship",
+          "Student",
+          "Agriculture",
+          "Financial"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mcms-ugsvb-aass",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "f8ZVJJoB0AGc0F0i5jnM",
+        "name": "Dr. A.N. Mukhopadhyay Needy Student Fund (B.Sc. Agriculture - Final Year Student)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to provide financial assistance of ₹25,000/- per year to meritorious & needy students pursuing B.Sc. Agriculture course in their final year of study, based on their genuine financial need, thereby helping to reduce their economic burden & support the continuation of their education.",
+        "benefits": "The scheme aims to provide financial assistance of ₹25,000/- per year to meritorious & needy students pursuing B.Sc. Agriculture course in their final year of study, based on their genuine financial need, thereby helping to reduce their economic burden & support the continuation of their education.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Needy Student",
+          "BSc Agriculture"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mukhopadhyaystudentfunduk",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "fsZUJJoB0AGc0F0iYznp",
+        "name": "Merit Scholarship (Top 3 UG Students)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to recognize and support academically outstanding undergraduate students by providing monthly financial assistance of ₹800/- in the form of scholarships to students in their 3rd year of Medical and 4th year of Veterinary undergraduate (UG) programs.",
+        "benefits": "The scheme aims to recognize and support academically outstanding undergraduate students by providing monthly financial assistance of ₹800/- in the form of scholarships to students in their 3rd year of Medical and 4th year of Veterinary undergraduate (UG) programs.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scholarship",
+          "Undergraduate",
+          "Merit",
+          "Student",
+          "Medical",
+          "Veterinary"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/msts",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "eKHCF5gBXu-iUKXqBnfj",
+        "name": "Financial Assistance for UPSC/APSC Mains Exam",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme provides financial assistance to ST and OBC/MOBC students of Assam who have cleared the APSC/UPSC preliminary exam and are appearing for the mains exam in the current year.",
+        "benefits": "The scheme provides financial assistance to ST and OBC/MOBC students of Assam who have cleared the APSC/UPSC preliminary exam and are appearing for the mains exam in the current year.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "UPSC",
+          "Examination",
+          "Financial Assistance",
+          "Education",
+          "Student"
+        ],
+        "state": "Assam",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/fauame",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "query": "4. I'm a first-year diploma student from a low-income family in Karnataka, and I need help paying my tuition fees and buying a laptop for my coursework.",
+    "intent": {
+      "occupations": [
+        "student"
+      ],
+      "state": "Karnataka",
+      "keyword": "first",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "first",
+        "year",
+        "diploma",
+        "student",
+        "income",
+        "family",
+        "karnataka",
+        "help",
+        "paying",
+        "tuition",
+        "fees",
+        "buying",
+        "laptop",
+        "coursework"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "NRezF5gB5uF80_MGGo-5",
+        "name": "Pragati Scholarship Scheme For Girl Students (Technical Diploma)",
+        "category": "Education & Learning",
+        "ministry": "Ministry of Education",
+        "description": "A scholarship scheme by AICTE for Girl Students admitted in 1st or 2nd Year of the technical diploma course in an AICTE approved institution. The benefits are provided for a period of max. of 3 years for first-year students and a max. of 2 years for second-year admitted students (later entry).",
+        "benefits": "A scholarship scheme by AICTE for Girl Students admitted in 1st or 2nd Year of the technical diploma course in an AICTE approved institution. The benefits are provided for a period of max. of 3 years for first-year students and a max. of 2 years for second-year admitted students (later entry).",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scholarship",
+          "Girl",
+          "Diploma",
+          "Education",
+          "Student",
+          "Higher Education",
+          "College Fee"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/psgs-dip",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "qaJsH50BXu-iUKXqmU28",
+        "name": "Top Class Education For Students With Disabilities",
+        "category": "Education & Learning",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "A scholarship scheme by DoEPwDs for Students with Disabilities (SwDs) pursuing studies beyond class 12th admitted in a full-time course in one of the 'notified institutions'.",
+        "benefits": "A scholarship scheme by DoEPwDs for Students with Disabilities (SwDs) pursuing studies beyond class 12th admitted in a full-time course in one of the 'notified institutions'.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Scholarship",
+          "Person With Disability",
+          "Empowerment",
+          "Tuition Fee",
+          "Books And Stationery"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/tce-swd",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "YKKTJ54BXu-iUKXq2lUY",
+        "name": "Pragati Scholarship Scheme For Girl Students (Technical Degree)",
+        "category": "Education & Learning",
+        "ministry": "Ministry of Education",
+        "description": "A scholarship scheme by MoE for Girl Students admitted in 1st or 2nd Year of the technical degree course in an AICTE approved institution. The benefits are provided for max. 4 years for first-year admitted students and max. 3 years for second-year admitted students through lateral entry.",
+        "benefits": "A scholarship scheme by MoE for Girl Students admitted in 1st or 2nd Year of the technical degree course in an AICTE approved institution. The benefits are provided for max. 4 years for first-year admitted students and max. 3 years for second-year admitted students through lateral entry.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Female",
+          "Scholarship",
+          "Degree",
+          "Student",
+          "Education",
+          "College Fee"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/psgs-deg",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "u8ddjJ4B0AGc0F0i-hMX",
+        "name": "Post Matric Scholarship Students With Disabilities",
+        "category": "Education & Learning",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "A scholarship scheme by DoEPwD for students with disabilities pursuing a post-matric qualification from UGC/AICTE recognized universities, i.e. students of Class 11th, Class 12th, including Polytechnics, Post-Matriculation Diploma/Certificates and Bachelor’s/Master’s Degree/Diploma in India.",
+        "benefits": "A scholarship scheme by DoEPwD for students with disabilities pursuing a post-matric qualification from UGC/AICTE recognized universities, i.e. students of Class 11th, Class 12th, including Polytechnics, Post-Matriculation Diploma/Certificates and Bachelor’s/Master’s Degree/Diploma in India.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Persons With Disability",
+          "Post-Matric",
+          "Student",
+          "Scholarship",
+          "Diploma",
+          "Degree",
+          "Graduation",
+          "Post-Graduation"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/post-dis",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "26LsjJ4BXu-iUKXqg1ea",
+        "name": "Top Class Education For Scheduled Caste Students",
+        "category": "Education & Learning",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "The Scheme aims at recognising and promoting quality education amongst students belonging to SCs by providing financial support. The Scheme will cover SC students for pursuing studies beyond the 12th class.",
+        "benefits": "The Scheme aims at recognising and promoting quality education amongst students belonging to SCs by providing financial support. The Scheme will cover SC students for pursuing studies beyond the 12th class.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Scholarship",
+          "Education",
+          "Scheduled Caste",
+          "Tuition Fee"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/tce-sc",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "query": "5. Main Gujarat ke ek chhote town mein fresher hoon aur apni khud ki mobile repair shop kholna chahta hoon, kya mujhe bina guarantee ke sasta loan mil sakta hai?",
+    "intent": {
+      "occupations": [
+        "small business"
+      ],
+      "state": "Gujarat",
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "gujarat",
+        "chhote",
+        "town",
+        "mein",
+        "fresher",
+        "hoon",
+        "apni",
+        "khud",
+        "mobile",
+        "repair",
+        "shop",
+        "kholna",
+        "chahta",
+        "hoon",
+        "mujhe",
+        "bina",
+        "guarantee",
+        "sasta",
+        "loan",
+        "sakta"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "9sdzkZ4B0AGc0F0iMRNe",
+        "name": "Credit Guarantee Scheme for Startups",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry Of Commerce And Industry",
+        "description": "Under this scheme to improve access to collateral-free debt funding for DPIIT-recognised startups by providing credit guarantees on eligible loan and debt facilities, thereby encouraging institutional lending and supporting startup growth and innovation.",
+        "benefits": "Under this scheme to improve access to collateral-free debt funding for DPIIT-recognised startups by providing credit guarantees on eligible loan and debt facilities, thereby encouraging institutional lending and supporting startup growth and innovation.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Startup",
+          "Credit Guarantee",
+          "Collateral-Free Laon",
+          "NCGTC",
+          "DPIIT"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/cgss",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "cKHhJ5gBXu-iUKXqjnle",
+        "name": "Small Business Scheme (Gujarat Gopalak Vikas Nigam)",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "",
+        "description": "The scheme aims to support small businesses. Through this scheme, individual loans at an annual interest rate are provided to members of the SEBC Rabari and Bharwad communities for establishing businesses, such as grocery shops, dairy parlours, and animal food sales centres.",
+        "benefits": "The scheme aims to support small businesses. Through this scheme, individual loans at an annual interest rate are provided to members of the SEBC Rabari and Bharwad communities for establishing businesses, such as grocery shops, dairy parlours, and animal food sales centres.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Grocery Stores",
+          "Dairy Parlors",
+          "Animal Feed Sales Centers",
+          "Mobile Repair Shop",
+          "Computer Repair Shop"
+        ],
+        "state": "Gujarat",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sbsggvn",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "gqGzF5gBXu-iUKXqH3QT",
+        "name": "Credit Enhancement Guarantee Scheme For The Scheduled Castes",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "a loan scheme by the Ministry of Social justice and Empowerment for Entrepreneurs of Scheduled Caste Category.",
+        "benefits": "a loan scheme by the Ministry of Social justice and Empowerment for Entrepreneurs of Scheduled Caste Category.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Entrepreneur",
+          "Scheduled Caste",
+          "Companies",
+          "Societies"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/cegssc",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "V8cN0pwB0AGc0F0ibgY6",
+        "name": "Mobile Food Court Van (DAADC)",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "",
+        "description": "The scheme aims to generate self-employment opportunities in the food and beverage sector by providing credit to unemployed scheduled caste individuals belonging to Antyodaya families. Under this scheme, loans are provided to the eligible beneficiaries at a concessional interest rate.",
+        "benefits": "The scheme aims to generate self-employment opportunities in the food and beverage sector by providing credit to unemployed scheduled caste individuals belonging to Antyodaya families. Under this scheme, loans are provided to the eligible beneficiaries at a concessional interest rate.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Loan",
+          "Self-employment",
+          "Scheduled Caste",
+          "Antyodaya",
+          "Food Court Van"
+        ],
+        "state": "Gujarat",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mfcvs",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "iBiIHp0B5uF80_MGoWMr",
+        "name": "New Swarnima Scheme For Women",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "A term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹ 2,00,000/- @ 5% per annum, thereby providing them social & financial security.",
+        "benefits": "A term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹ 2,00,000/- @ 5% per annum, thereby providing them social & financial security.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Entrepreneur",
+          "Women",
+          "Business",
+          "Empowerment",
+          "Backward Class",
+          "Financial Assistance"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/nssw",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "query": "6. मैं झारखंड में बेरोज़गार हूँ और वेल्डिंग या इलेक्ट्रीशियन का काम सीखकर अपना रोज़गार शुरू करना चाहता हूँ, ट्रेनिंग और औज़ार के लिए कहाँ से मदद मिलेगी?",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": []
+    },
+    "schemes": [
+      {
+        "id": "HqHZF5gBXu-iUKXqT3hv",
+        "name": "State Government Backward Class Scholarship (Class 6 to 10)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme is implemented by the School Education Department, Govt. of Madhya Pradesh, aims to ensure the continuity of education for students from the Backward Classes. Under this scheme, scholarships are provided to Backward Classes students studying in Classes 6 to 10.",
+        "benefits": "The scheme is implemented by the School Education Department, Govt. of Madhya Pradesh, aims to ensure the continuity of education for students from the Backward Classes. Under this scheme, scholarships are provided to Backward Classes students studying in Classes 6 to 10.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Backward Class",
+          "Scholarship",
+          "Student"
+        ],
+        "state": "Madhya Pradesh",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sgbcs",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "dKJZKp4BXu-iUKXqfFUR",
+        "name": "National Apprenticeship Promotion Scheme-2",
+        "category": "Skills & Employment",
+        "ministry": "Ministry Of Skill Development And Entrepreneurship",
+        "description": "To promote apprenticeship training in the country, by providing partial stipend support to the apprentices engaged under the Apprentice Act, 1961, undertaking capacity building of the apprenticeship ecosystem, and providing advocacy assistance to the stakeholders.",
+        "benefits": "To promote apprenticeship training in the country, by providing partial stipend support to the apprentices engaged under the Apprentice Act, 1961, undertaking capacity building of the apprenticeship ecosystem, and providing advocacy assistance to the stakeholders.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Apprenticeship Training",
+          "Skilled Workforce",
+          "Up-skilling Opportunities",
+          "Skill India Programme"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/naps",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "CRfZF5gB5uF80_MGTpOA",
+        "name": "General Poor Class Scholarship (Class 6 to 8)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "Under this scheme, scholarships are provided to students studying in Classes 6 to 8 in government schools. Students whose annual family income is less than ₹1,00,000/- and who belong to the Below Poverty Line (BPL) category are eligible for the benefits.",
+        "benefits": "Under this scheme, scholarships are provided to students studying in Classes 6 to 8 in government schools. Students whose annual family income is less than ₹1,00,000/- and who belong to the Below Poverty Line (BPL) category are eligible for the benefits.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Scholarship",
+          "BPL",
+          "Government School"
+        ],
+        "state": "Madhya Pradesh",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/gpcs",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "QaHbF5gBXu-iUKXq33h8",
+        "name": "Mukhyamantri Apprenticeship Yojana",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to enhance the employability of Gujarat's youth through apprenticeship training, offering financial incentives to employers, and promoting skill development across various industries.",
+        "benefits": "The scheme aims to enhance the employability of Gujarat's youth through apprenticeship training, offering financial incentives to employers, and promoting skill development across various industries.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Apprenticeship",
+          "Training",
+          "Skill Development",
+          "Youth",
+          "Employment"
+        ],
+        "state": "Gujarat",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mayg",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "UBhx7poB5uF80_MGBldB",
+        "name": "Paalna Ghar (Crèche)",
+        "category": "Women and Child",
+        "ministry": "",
+        "description": "The scheme aims to provide day care facilities for children aged 6 months to 6 years of working couples at a nominal monthly fee in Crèches.",
+        "benefits": "The scheme aims to provide day care facilities for children aged 6 months to 6 years of working couples at a nominal monthly fee in Crèches.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Palna Ghar",
+          "Creche",
+          "Childcare",
+          "Day Care"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pgc",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "query": "7. Main Haryana mein ek pregnant housewife hoon, mujhe delivery se pehle aur baad mein poshan aur hospital ke kharche ke liye thodi madad chahiye.",
+    "intent": {
+      "occupations": [
+        "women"
+      ],
+      "state": "Haryana",
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "haryana",
+        "mein",
+        "pregnant",
+        "housewife",
+        "hoon",
+        "mujhe",
+        "delivery",
+        "pehle",
+        "baad",
+        "mein",
+        "poshan",
+        "hospital",
+        "kharche",
+        "liye",
+        "thodi",
+        "madad",
+        "chahiye"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "8aJZhZ0BXu-iUKXqjk_x",
+        "name": "Janani Suraksha Yojana (JSY)",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Health & Family Welfare",
+        "description": "The scheme aims to reduce maternal and neonatal mortality by promoting institutional deliveries among poor pregnant women. It offers cash assistance for institutional and home deliveries, along with antenatal and postnatal care support, primarily benefiting poor pregnant women across India.",
+        "benefits": "The scheme aims to reduce maternal and neonatal mortality by promoting institutional deliveries among poor pregnant women. It offers cash assistance for institutional and home deliveries, along with antenatal and postnatal care support, primarily benefiting poor pregnant women across India.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Pregnancy",
+          "Woman",
+          "Female",
+          "Delivery",
+          "Child",
+          "Health"
+        ],
+        "state": "Jammu and Kashmir, Rajasthan, Uttar Pradesh, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Odisha",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/jsy1",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "BBe7F5gB5uF80_MGVZEG",
+        "name": "Financial Assistance for Working Women Workers or Wives of Male Workers for Maternity- Haryana Labour Welfare Board",
+        "category": "Women and Child",
+        "ministry": "",
+        "description": "Under this scheme, financial assistance of ₹10,000/- is provided to female workers and wives of male workers working in industrial and commercial establishments in the state of Haryana for the delivery of up to two children (three girls or two boys).",
+        "benefits": "Under this scheme, financial assistance of ₹10,000/- is provided to female workers and wives of male workers working in industrial and commercial establishments in the state of Haryana for the delivery of up to two children (three girls or two boys).",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Maternity",
+          "Worker",
+          "Financial Assistance",
+          "Labour"
+        ],
+        "state": "Haryana",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/fawwwwmwmhlwb",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "gaHCF5gBXu-iUKXqCHdR",
+        "name": "Mukhya Mantri Matritva Sahayata Yojana",
+        "category": "Women and Child",
+        "ministry": "",
+        "description": "The scheme \"Mukhya Mantri Matritva Sahayata Yojana\" by the Women and Child Development Department, Haryana, aims to provide a cash incentive of ₹5,000/- during maternity to eligible pregnant and lactating women on the birth of a second child (boy).",
+        "benefits": "The scheme \"Mukhya Mantri Matritva Sahayata Yojana\" by the Women and Child Development Department, Haryana, aims to provide a cash incentive of ₹5,000/- during maternity to eligible pregnant and lactating women on the birth of a second child (boy).",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Women",
+          "Maternity Benefit",
+          "Lactating Mothers",
+          "Pregnancy Care",
+          "Child"
+        ],
+        "state": "Haryana",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mmmsyh",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "KBezF5gB5uF80_MGF49S",
+        "name": "Health Minister’s Discretionary Grant",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Health & Family Welfare",
+        "description": "A health scheme by Ministry of Health & Family Welfare for financially poor patients to defray a part of the expenditure on Hospitalization/treatment in Government Hospitals,for life threatening diseases covered under Rashtriya Arogya Nidhi (RAN), in cases where free medical facilities aren't there.",
+        "benefits": "A health scheme by Ministry of Health & Family Welfare for financially poor patients to defray a part of the expenditure on Hospitalization/treatment in Government Hospitals,for life threatening diseases covered under Rashtriya Arogya Nidhi (RAN), in cases where free medical facilities aren't there.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Health",
+          "Disease",
+          "Hospital",
+          "Medical Facility",
+          "Patient"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/hmdg",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "n6LKSJ0BXu-iUKXqsU6m",
+        "name": "Janani Shishu Suraksha Karyakram",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Health & Family Welfare",
+        "description": "The scheme aims to provide completely free and cashless delivery, including caesarean section, for pregnant women at government health facilities along with free treatment for sick newborns and infants.\n",
+        "benefits": "The scheme aims to provide completely free and cashless delivery, including caesarean section, for pregnant women at government health facilities along with free treatment for sick newborns and infants.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Pregnant",
+          "Newborn Child",
+          "Medicine",
+          "Free Diet",
+          "Women",
+          "Diagnostics",
+          "Free Transport For Hospitalisation"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/jssk",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "query": "8. यार, मेरी तीन साल की बेटी है और हम छत्तीसगढ़ में रहते हैं, उसकी आगे की पढ़ाई के लिए कोई सुरक्षित बचत या सरकारी मदद चाहिए, क्या हो सकता है?",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": []
+    },
+    "schemes": [
+      {
+        "id": "4hjj6JoB5uF80_MGVlZS",
+        "name": "Scholarship to Divyang Students (Class 1 to 8)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to provide financial assistance of ₹600/- for students in Class 1 to 5 and ₹960/- for students in Class 6 to 8, to regularly enrolled disable students.",
+        "benefits": "The scheme aims to provide financial assistance of ₹600/- for students in Class 1 to 5 and ₹960/- for students in Class 6 to 8, to regularly enrolled disable students.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scholarship",
+          "Student",
+          "PwD",
+          "Disabled Student"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sdsc18",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "Vhhvrp0B5uF80_MG42fP",
+        "name": "Post Office Savings Account(SB)",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Communication",
+        "description": "The objective of the Post Office Savings Account (SB) scheme is to encourage people to save money safely with the government. It offers easy access, a low minimum balance of ₹500, and steady interest, helping individuals build regular saving habits.",
+        "benefits": "The objective of the Post Office Savings Account (SB) scheme is to encourage people to save money safely with the government. It offers easy access, a low minimum balance of ₹500, and steady interest, helping individuals build regular saving habits.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Post Office",
+          "Savings Account",
+          "Interest Payable",
+          "Banking"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/posa",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "JsbZF5gB0AGc0F0iVTes",
+        "name": "State Government ST Scholarship (Class 1 to 8)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme was launched by the Tribal Affairs Department, Government of Madhya Pradesh, aims to give benefits for improving the educational status of scheduled tribe students. Under this scheme, scholarships are provided to Scheduled Tribe students in Classes 1 to 8.",
+        "benefits": "The scheme was launched by the Tribal Affairs Department, Government of Madhya Pradesh, aims to give benefits for improving the educational status of scheduled tribe students. Under this scheme, scholarships are provided to Scheduled Tribe students in Classes 1 to 8.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Scheduled Tribe",
+          "Scholarship",
+          "Student"
+        ],
+        "state": "Madhya Pradesh",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sgsts",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "Vxhwrp0B5uF80_MGJ2ew",
+        "name": "National Savings Recurring Deposit Account(RD)",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Communication",
+        "description": "The objective of the National Savings Recurring Deposit (RD) scheme is to encourage people to save small amounts regularly every month and build savings with safe returns at 6.7% per annum.",
+        "benefits": "The objective of the National Savings Recurring Deposit (RD) scheme is to encourage people to save small amounts regularly every month and build savings with safe returns at 6.7% per annum.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Banking",
+          "National Savings",
+          "Loan",
+          "Deposit Account"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/nsrdard",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "CRfZF5gB5uF80_MGTpOA",
+        "name": "General Poor Class Scholarship (Class 6 to 8)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "Under this scheme, scholarships are provided to students studying in Classes 6 to 8 in government schools. Students whose annual family income is less than ₹1,00,000/- and who belong to the Below Poverty Line (BPL) category are eligible for the benefits.",
+        "benefits": "Under this scheme, scholarships are provided to students studying in Classes 6 to 8 in government schools. Students whose annual family income is less than ₹1,00,000/- and who belong to the Below Poverty Line (BPL) category are eligible for the benefits.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Student",
+          "Scholarship",
+          "BPL",
+          "Government School"
+        ],
+        "state": "Madhya Pradesh",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/gpcs",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "query": "9. Mere dada Bihar mein rehte hain, 72 saal ke hain aur unki koi income nahi hai, unhe har mahine guzare ke liye pension chahiye.",
+    "intent": {
+      "occupations": [],
+      "state": "Bihar",
+      "keyword": "mere",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "mere",
+        "dada",
+        "bihar",
+        "mein",
+        "rehte",
+        "hain",
+        "saal",
+        "hain",
+        "unki",
+        "income",
+        "nahi",
+        "unhe",
+        "mahine",
+        "guzare",
+        "liye",
+        "pension",
+        "chahiye"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "d6G3F5gBXu-iUKXqr3XG",
+        "name": "Mukhyamantri Vridhjan Pension Yojna",
+        "category": "Social welfare & Empowerment",
+        "ministry": "",
+        "description": "The scheme “Mukhyamantri Vridhjan Pension Yojna” is an old-age pension scheme implemented by the Department of Social Welfare, Government of Bihar to provide financial assistance to elderly citizens. Under the scheme, a monthly pension is given to individuals who are aged 60 years or above. ",
+        "benefits": "The scheme “Mukhyamantri Vridhjan Pension Yojna” is an old-age pension scheme implemented by the Department of Social Welfare, Government of Bihar to provide financial assistance to elderly citizens. Under the scheme, a monthly pension is given to individuals who are aged 60 years or above. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Old Age",
+          "Pension",
+          "Senior Citizen",
+          "Financial Assistance"
+        ],
+        "state": "Bihar",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/mvpy-bihar",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "i6G9F5gBXu-iUKXqZnaJ",
+        "name": "Indira Gandhi National Old Age Pension Scheme- Bihar",
+        "category": "Social welfare & Empowerment",
+        "ministry": "",
+        "description": "Under this scheme, a monthly pension is provided to elderly people (women/men) aged 60 years or above belonging to Below Poverty Line (BPL) families to support them financially. This scheme is centrally sponsored.",
+        "benefits": "Under this scheme, a monthly pension is provided to elderly people (women/men) aged 60 years or above belonging to Below Poverty Line (BPL) families to support them financially. This scheme is centrally sponsored.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Indira Gandhi",
+          "Old Age",
+          "Pension",
+          "Senior Citizen",
+          "BPL"
+        ],
+        "state": "Bihar",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/ignoapsb",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "i6KWR5wBXu-iUKXqfkfk",
+        "name": "Pradhan Mantri Shram Yogi Maan-dhan",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Labour and Employment",
+        "description": "The scheme aims to provide old-age income security by offering monthly pension benefits to unorganized workers and their families. ",
+        "benefits": "The scheme aims to provide old-age income security by offering monthly pension benefits to unorganized workers and their families. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Pension",
+          "Unorganized Workers",
+          "Old Age",
+          "Family Pension"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pm-sym",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "XhezF5gB5uF80_MGI48n",
+        "name": "Atal Pension Yojana",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Finance",
+        "description": "Atal Pension Yojana (APY) is an old age income security scheme for a  savings account holder  in the age group of 18-40 years,  who is not an income tax-payee. It helps to address longevity risks among  workers in unorganized sector and encourages the workers to voluntarily save for retirement.",
+        "benefits": "Atal Pension Yojana (APY) is an old age income security scheme for a  savings account holder  in the age group of 18-40 years,  who is not an income tax-payee. It helps to address longevity risks among  workers in unorganized sector and encourages the workers to voluntarily save for retirement.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Pension",
+          "Unorganized Workers",
+          "Bank Account Holders"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/apy",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "-xh2hZ0B5uF80_MG3mUb",
+        "name": "Indira Gandhi National Widow Pension Scheme",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Rural Development",
+        "description": "A non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.\n",
+        "benefits": "A non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Widow",
+          "Pension",
+          "Below Poverty Line - BPL"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/ignwps",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "query": "10. मेरी चाची राजस्थान में रहती हैं, हाल ही में विधवा हुई हैं और घर चलाने के लिए उन्हें नियमित मासिक सहारा चाहिए, कैसे अप्लाई करें?",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": []
+    },
+    "schemes": [
+      {
+        "id": "FBe3F5gB5uF80_MGMZCz",
+        "name": "National Scheme of Apprenticeship Training",
+        "category": "Education & Learning",
+        "ministry": "Ministry of Education",
+        "description": "The primary goal of this scheme is to bridge the gap in practical experience for fresh Graduate Engineers, Diploma holders, and 10+2 Vocational pass-outs in approximately 10,000 industrial establishments. The apprentices undergo a one-year training period, receiving a monthly stipend.",
+        "benefits": "The primary goal of this scheme is to bridge the gap in practical experience for fresh Graduate Engineers, Diploma holders, and 10+2 Vocational pass-outs in approximately 10,000 industrial establishments. The apprentices undergo a one-year training period, receiving a monthly stipend.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Skill",
+          "Training",
+          "Apprentice",
+          "Student"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/nsat",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "-xh2hZ0B5uF80_MG3mUb",
+        "name": "Indira Gandhi National Widow Pension Scheme",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Rural Development",
+        "description": "A non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.\n",
+        "benefits": "A non-contributory pension scheme to provide social security to widows of poor family (BPL)  of the society.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Widow",
+          "Pension",
+          "Below Poverty Line - BPL"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/ignwps",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "8aFAKZkBXu-iUKXqXnkg",
+        "name": "Minority Scholarship Scheme for Class 1 to 10",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "The scheme aims to provide scholarships to students belonging to minority communities who are studying in Classes 1 to 10 in any recognized government/non-government educational institution in Uttarakhand.",
+        "benefits": "The scheme aims to provide scholarships to students belonging to minority communities who are studying in Classes 1 to 10 in any recognized government/non-government educational institution in Uttarakhand.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Minority Community",
+          "Scholarship",
+          "Student"
+        ],
+        "state": "Uttarakhand",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmssfm",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "vKIO-5wBXu-iUKXq20z-",
+        "name": "Employees' Pension Scheme",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Labour and Employment",
+        "description": "The scheme ensures retirement security for employees covered under the EPF Act, offering monthly pensions, family pensions, and withdrawal benefits. It targets workers in organised sectors, providing financial support post-retirement, during disability, or to dependents after the member’s death.",
+        "benefits": "The scheme ensures retirement security for employees covered under the EPF Act, offering monthly pensions, family pensions, and withdrawal benefits. It targets workers in organised sectors, providing financial support post-retirement, during disability, or to dependents after the member’s death.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Employment",
+          "Pension",
+          "Retirement",
+          "Senior Citizen",
+          "EPFO"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/eps",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "Z6IP0pwBXu-iUKXqxUpy",
+        "name": "Scheme to Encourage the Children of Sanitation Workers Who have Passed the Class 10/12 Examination (GSKVN)",
+        "category": "Education & Learning",
+        "ministry": "",
+        "description": "Under this scheme, children of sanitation workers who have achieved first, second, or third rank in the board exams of Class 10 and Class 12 (General Stream and Science Stream) across the state are awarded cash prizes and certificates of appreciation.",
+        "benefits": "Under this scheme, children of sanitation workers who have achieved first, second, or third rank in the board exams of Class 10 and Class 12 (General Stream and Science Stream) across the state are awarded cash prizes and certificates of appreciation.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Top Rank",
+          "Student",
+          "Cash Prize",
+          "Sanitation Worker",
+          "Class 10",
+          "Class 12"
+        ],
+        "state": "Gujarat",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/secshms1012e",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "query": "11. My brother lives in Kerala and has a 70% visual disability—he needs assistive devices and regular medical checkup coverage.",
+    "intent": {
+      "occupations": [],
+      "state": "Kerala",
+      "keyword": "brother",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "brother",
+        "lives",
+        "kerala",
+        "visual",
+        "disability",
+        "needs",
+        "assistive",
+        "devices",
+        "regular",
+        "medical",
+        "checkup",
+        "coverage"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "9Mb9F5gB0AGc0F0i4Dd5",
+        "name": "Scheme For Providing Assistive Devices To Differently Abled Persons",
+        "category": "Social welfare & Empowerment",
+        "ministry": "",
+        "description": "The scheme “Scheme for Providing Assistive Devices to Differently Abled Persons” was launched by the Department of Social Justice, Government of Kerala.",
+        "benefits": "The scheme “Scheme for Providing Assistive Devices to Differently Abled Persons” was launched by the Department of Social Justice, Government of Kerala.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Differently Abled Persons",
+          "Assistive Devices",
+          "Social Welfare",
+          "Disability",
+          "PwD"
+        ],
+        "state": "Kerala",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/spaddap",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "LcdNqp0B0AGc0F0isw2h",
+        "name": "Production Linked Incentive Scheme for Promoting Domestic Manufacturing of Medical Devices",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry Of Chemicals And Fertilizers",
+        "description": "The objective of the Scheme is to provide financial incentive to boost domestic manufacturing and attract large investments in the Medical Device Sector.\n\n",
+        "benefits": "The objective of the Scheme is to provide financial incentive to boost domestic manufacturing and attract large investments in the Medical Device Sector.\n\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Production Linked Incentive",
+          "PLI",
+          "Medical Devices Manufacturing",
+          "Incremental Sales Incentive",
+          "Domestic Manufacturing",
+          "Import Reduction",
+          "Investment Promotion"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/plispdmmd",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "66IcjZ4BXu-iUKXqI1dw",
+        "name": "Financial Assistance For Allied Cultural Activities",
+        "category": "Sports & Culture",
+        "ministry": "Ministry Of Culture",
+        "description": "The scheme provide financial assistance for creating infrastructure and assets that enhance audio-visual experiences for cultural activities, enabling regular live performances and festivals at locations that attract large numbers of tourists and visitors.",
+        "benefits": "The scheme provide financial assistance for creating infrastructure and assets that enhance audio-visual experiences for cultural activities, enabling regular live performances and festivals at locations that attract large numbers of tourists and visitors.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Culture",
+          "Financial Assistance",
+          "Audio-visual",
+          "Equipment",
+          "NGO"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/faaca",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "VxezF5gB5uF80_MGIY8p",
+        "name": "RMEWF-Financial Assistance For Medical Treatment Of Ex-Servicemen",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Defence",
+        "description": "A scheme to provide financial assistance to a non-pensioner Ex-Servicemen/widows of ranks up to Havildar/equivalent to meet routine medical expenses.\n",
+        "benefits": "A scheme to provide financial assistance to a non-pensioner Ex-Servicemen/widows of ranks up to Havildar/equivalent to meet routine medical expenses.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Ex-Servicemen",
+          "Health Checkup",
+          "Medical Expenses",
+          "Health Treatment",
+          "Widow Of Ex-Servicemen"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/rmewf",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "Xhjl050B5uF80_MGhmhA",
+        "name": "Divyangjan Kaushal Yojana",
+        "category": "Skills & Employment",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "The scheme aims to ensure dignified livelihood opportunities for Persons with Disabilities (PwDs) by providing industry-relevant and customized training specific to each group. The scheme provides skill development in high-growth sectors such as Information Technology, Animation, Visual Effect, etc.",
+        "benefits": "The scheme aims to ensure dignified livelihood opportunities for Persons with Disabilities (PwDs) by providing industry-relevant and customized training specific to each group. The scheme provides skill development in high-growth sectors such as Information Technology, Animation, Visual Effect, etc.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Disability",
+          "PwD",
+          "Divyangjan",
+          "Training",
+          "Skilling",
+          "Livelihood"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/dky",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "query": "12. Main West Bengal mein ek auto driver hoon, agar achanak koi bada operation karwana pade toh ilaj ke kharche ke liye koi health cover chahiye.",
+    "intent": {
+      "occupations": [],
+      "state": "West Bengal",
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "west",
+        "bengal",
+        "mein",
+        "auto",
+        "driver",
+        "hoon",
+        "agar",
+        "achanak",
+        "bada",
+        "operation",
+        "karwana",
+        "pade",
+        "ilaj",
+        "kharche",
+        "liye",
+        "health",
+        "cover",
+        "chahiye"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "DBfZF5gB5uF80_MGUJOJ",
+        "name": "Medical Expenses-Treatment for Major Ailments Including Surgery",
+        "category": "Health & Wellness",
+        "ministry": "",
+        "description": "\"Medical Expenses-Treatment for Major Ailments Including Surgery'' scheme by the BOCW Welfare Board, Labour Dept.,West Bengal, is a welfare scheme that provides medical expenses for the treatment of beneficiary or his/ her dependents suffering from Cancer, Heart disease, Kidney disease, T.B. etc.",
+        "benefits": "\"Medical Expenses-Treatment for Major Ailments Including Surgery'' scheme by the BOCW Welfare Board, Labour Dept.,West Bengal, is a welfare scheme that provides medical expenses for the treatment of beneficiary or his/ her dependents suffering from Cancer, Heart disease, Kidney disease, T.B. etc.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Labour",
+          "Building Worker",
+          "Construction Worker",
+          "Treatment",
+          "Ailments",
+          "Surgery",
+          "Medical Expenses"
+        ],
+        "state": "West Bengal",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/metfmaiswb",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "HMY7GJgB0AGc0F0iJDiP",
+        "name": "West Bengal Transport Workers’ Social Security Scheme: Medical Benefit for Major Ailments",
+        "category": "Health & Wellness",
+        "ministry": "",
+        "description": "This scheme provides financial assistance for the treatment of beneficiaries or their family members suffering from major ailments like cancer, TB, brain stroke, cardiac problems, and others.\n",
+        "benefits": "This scheme provides financial assistance for the treatment of beneficiaries or their family members suffering from major ailments like cancer, TB, brain stroke, cardiac problems, and others.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Social Security",
+          "Transport Worker",
+          "Health & Wellness",
+          "Major Ailments",
+          "Medical Benefit"
+        ],
+        "state": "West Bengal",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/wbtwsmbma",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "Bcc9iZwB0AGc0F0iRASU",
+        "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Health & Family Welfare",
+        "description": "AB PM-JAY is a health insurance scheme for low-income families in rural and urban areas. The scheme aims to provide affordable healthcare facilities to the Poor. It is the largest health assurance scheme in the world which aims at providing a health cover of ₹5,00,000/- per family per year.",
+        "benefits": "AB PM-JAY is a health insurance scheme for low-income families in rural and urban areas. The scheme aims to provide affordable healthcare facilities to the Poor. It is the largest health assurance scheme in the world which aims at providing a health cover of ₹5,00,000/- per family per year.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Health",
+          "Insurance",
+          "Cashless Treatment",
+          "Hospitalization Cover"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/ab-pmjay",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "P8YVlJkB0AGc0F0iuzkU",
+        "name": "Support for Marginalized Individuals for Livelihood and Enterprise (SMILE): Composite Medical Health for Transgender Persons",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Social Justice and Empowerment",
+        "description": "The scheme aims to provide health Insurance coverage to all Transgender persons living in India to improve their health condition through proper treatment including sex re-assignment surgeries as well as medical support. The scheme provides health insurance in the form of Ayushman Bharat Plus.",
+        "benefits": "The scheme aims to provide health Insurance coverage to all Transgender persons living in India to improve their health condition through proper treatment including sex re-assignment surgeries as well as medical support. The scheme provides health insurance in the form of Ayushman Bharat Plus.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Transgender",
+          "Healthcare",
+          "Insurance",
+          "Surgery",
+          "Medical",
+          "Health"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/cmhtp-crwtp-smile",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "VxezF5gB5uF80_MGIY8p",
+        "name": "RMEWF-Financial Assistance For Medical Treatment Of Ex-Servicemen",
+        "category": "Health & Wellness",
+        "ministry": "Ministry Of Defence",
+        "description": "A scheme to provide financial assistance to a non-pensioner Ex-Servicemen/widows of ranks up to Havildar/equivalent to meet routine medical expenses.\n",
+        "benefits": "A scheme to provide financial assistance to a non-pensioner Ex-Servicemen/widows of ranks up to Havildar/equivalent to meet routine medical expenses.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Ex-Servicemen",
+          "Health Checkup",
+          "Medical Expenses",
+          "Health Treatment",
+          "Widow Of Ex-Servicemen"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/rmewf",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "query": "13. Hum Tamil Nadu mein kiraye ke kachche makan mein rehte hain, mujhe apna pakka ghar banane ya repair karwane ke liye paisa chahiye.",
+    "intent": {
+      "occupations": [],
+      "state": "Tamil Nadu",
+      "keyword": "tamil",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "tamil",
+        "nadu",
+        "mein",
+        "kiraye",
+        "kachche",
+        "makan",
+        "mein",
+        "rehte",
+        "hain",
+        "mujhe",
+        "apna",
+        "pakka",
+        "ghar",
+        "banane",
+        "repair",
+        "karwane",
+        "liye",
+        "paisa",
+        "chahiye"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "3sa-F5gB0AGc0F0iYTW4",
+        "name": "District Central Cooperative Banks and through its Branches: For Housing, House Construction, Repair Extension Loan",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "",
+        "description": "The scheme offers loans up to ₹10,00,000/- for housing, house construction, and repair/extension purposes, at a 12% interest rate to provide financial aid to citizens for housing needs.\n",
+        "benefits": "The scheme offers loans up to ₹10,00,000/- for housing, house construction, and repair/extension purposes, at a 12% interest rate to provide financial aid to citizens for housing needs.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Housing",
+          "Construction",
+          "Repair Extension",
+          "Loan"
+        ],
+        "state": "Tamil Nadu",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/dccbfhl",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "MMfxbJ0B0AGc0F0iKgsA",
+        "name": "Credit Linked Subsidy Scheme for Middle Income Group",
+        "category": "Housing & Shelter",
+        "ministry": "Ministry Of Housing & Urban Affairs",
+        "description": "Under Credit Linked Subsidy Scheme, beneficiaries of Middle-Income Group (MIG) can seek housing loans from Banks, Housing Finance Companies and other such institutions for acquisition/ construction of house (including re-purchase).",
+        "benefits": "Under Credit Linked Subsidy Scheme, beneficiaries of Middle-Income Group (MIG) can seek housing loans from Banks, Housing Finance Companies and other such institutions for acquisition/ construction of house (including re-purchase).",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Credit Linked",
+          "Subsidy",
+          "Loan",
+          "House",
+          "MIG",
+          "CLSS"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/clssmig",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "vhe-F5gB5uF80_MGYJHX",
+        "name": "Construction of Free Houses for Tribals",
+        "category": "Housing & Shelter",
+        "ministry": "",
+        "description": "This scheme provides free houses to tribals who already possess free house site pattas. The construction of the houses is carried out by government authorities, ensuring shelter for tribal communities.\n",
+        "benefits": "This scheme provides free houses to tribals who already possess free house site pattas. The construction of the houses is carried out by government authorities, ensuring shelter for tribal communities.\n",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Tribal Welfare",
+          "Free House Construction"
+        ],
+        "state": "Tamil Nadu",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/cofhft",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "VBgf_Z0B5uF80_MGomlG",
+        "name": "PM – Surya Ghar: Muft Bijli Yojana",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of New and Renewable Energy",
+        "description": "\"PM Surya Ghar: Muft Bijli Yojana\" is a government scheme that aims to provide free electricity to households in India.",
+        "benefits": "\"PM Surya Ghar: Muft Bijli Yojana\" is a government scheme that aims to provide free electricity to households in India.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Rooftop Solar",
+          "Solar Plant",
+          "Energy Saver",
+          "Renewable Energy"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmsgmb",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "SaLpzZ0BXu-iUKXqtVLK",
+        "name": "Pradhan Mantri Awas Yojana - Urban",
+        "category": "Housing & Shelter",
+        "ministry": "Ministry Of Housing & Urban Affairs",
+        "description": "Pradhan Mantri Awas Yojana - Urban (PMAY-U) Scheme was launched on 25th June 2015 by the Hon’ble Prime Minister to provide all-weather pucca houses to all eligible urban households across the nation with the vision of ‘Housing for All’. ",
+        "benefits": "Pradhan Mantri Awas Yojana - Urban (PMAY-U) Scheme was launched on 25th June 2015 by the Hon’ble Prime Minister to provide all-weather pucca houses to all eligible urban households across the nation with the vision of ‘Housing for All’. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Housing",
+          "Urban",
+          "Rehabilitation",
+          "Loan",
+          "Sanitation"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmay-u",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "query": "14. Main Odisha se ek aam middle-class insaan hoon aur life mein thoda stuck feel kar raha hoon, aage badhne ke liye koi sarkaari madad chahiye.",
+    "intent": {
+      "occupations": [],
+      "state": "Odisha",
+      "keyword": "main",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": [
+        "main",
+        "odisha",
+        "middle",
+        "class",
+        "insaan",
+        "hoon",
+        "life",
+        "mein",
+        "thoda",
+        "stuck",
+        "feel",
+        "raha",
+        "hoon",
+        "aage",
+        "badhne",
+        "liye",
+        "sarkaari",
+        "madad",
+        "chahiye"
+      ]
+    },
+    "schemes": [
+      {
+        "id": "vKGzF5gBXu-iUKXqkHQT",
+        "name": "Aam Aadmi Bima Yojana",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Labour and Employment",
+        "description": "The Aam Aadmi Bima Yojana (AABY) is a social security scheme for rural landless households implemented by the Ministry of Labour & Employment, Government of India. The scheme provides insurance coverage to the head of the household or an earning member of the family in the age group of 18 to 59.",
+        "benefits": "The Aam Aadmi Bima Yojana (AABY) is a social security scheme for rural landless households implemented by the Ministry of Labour & Employment, Government of India. The scheme provides insurance coverage to the head of the household or an earning member of the family in the age group of 18 to 59.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Bima",
+          "Insurance",
+          "Labour Welfare",
+          "DBT",
+          "Incentive"
+        ],
+        "state": "Assam",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/aaby",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "4qKTYZ0BXu-iUKXq1E4i",
+        "name": "Entrepreneurship and Skill Development Programme ",
+        "category": "Business & Entrepreneurship",
+        "ministry": "Ministry Of Micro, Small and Medium Enterprises",
+        "description": "The scheme aims to promote entrepreneurship and skill development among youth by providing training and support for setting up MSMEs and self-employment ventures.",
+        "benefits": "The scheme aims to promote entrepreneurship and skill development among youth by providing training and support for setting up MSMEs and self-employment ventures.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Entrepreneurship",
+          "Skill Development",
+          "MSME",
+          "ESDP",
+          "Self-employment"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/esdp",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "MMfxbJ0B0AGc0F0iKgsA",
+        "name": "Credit Linked Subsidy Scheme for Middle Income Group",
+        "category": "Housing & Shelter",
+        "ministry": "Ministry Of Housing & Urban Affairs",
+        "description": "Under Credit Linked Subsidy Scheme, beneficiaries of Middle-Income Group (MIG) can seek housing loans from Banks, Housing Finance Companies and other such institutions for acquisition/ construction of house (including re-purchase).",
+        "benefits": "Under Credit Linked Subsidy Scheme, beneficiaries of Middle-Income Group (MIG) can seek housing loans from Banks, Housing Finance Companies and other such institutions for acquisition/ construction of house (including re-purchase).",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Credit Linked",
+          "Subsidy",
+          "Loan",
+          "House",
+          "MIG",
+          "CLSS"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/clssmig",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "msazF5gB0AGc0F0iHTN4",
+        "name": "Skill Loan Scheme",
+        "category": "Skills & Employment",
+        "ministry": "Ministry Of Skill Development And Entrepreneurship",
+        "description": "A Skill loan scheme by Ministry of Skill Development and Entrepreneurship to provide loan upto Rs. 1,50,000 to student who has secured admission in a course run by Industrial Training Institutes (ITIs), Polytechnics or in a school recognized by Central or State education Boards or in a college affil",
+        "benefits": "A Skill loan scheme by Ministry of Skill Development and Entrepreneurship to provide loan upto Rs. 1,50,000 to student who has secured admission in a course run by Industrial Training Institutes (ITIs), Polytechnics or in a school recognized by Central or State education Boards or in a college affil",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Skill Development",
+          "Student",
+          "Industrial Training Institutes (ITIs)",
+          "Polytechnics"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sl",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "bBezF5gB5uF80_MGi4_I",
+        "name": "Odisha State Treatment Fund",
+        "category": "Health & Wellness",
+        "ministry": "",
+        "description": "The Odisha State Treatment Fund will provide financial assistance for treatment of the poor patients suffering from life threatening disorders & diseases. The financial assistance will be released to the Medical Institutions where the patient undergoes treatment.",
+        "benefits": "The Odisha State Treatment Fund will provide financial assistance for treatment of the poor patients suffering from life threatening disorders & diseases. The financial assistance will be released to the Medical Institutions where the patient undergoes treatment.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Financial Assistance",
+          "Patients",
+          "Life Threatening Disorders & Diseases"
+        ],
+        "state": "Odisha",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/ostf",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "query": "15. यार, मैं असम में रहता हूँ और मुझे बस कुछ ऐसा चाहिए जिससे घर का महीना थोड़ा आराम से निकल जाए, समझ नहीं आ रहा किससे बात करूँ।",
+    "intent": {
+      "occupations": [],
+      "state": null,
+      "keyword": "",
+      "categories": [],
+      "age": null,
+      "income": null,
+      "caste": null,
+      "raw_keywords": []
+    },
+    "schemes": [
+      {
+        "id": "wBe-F5gB5uF80_MGYZGk",
+        "name": "15 Days Skill Up-gradation Training",
+        "category": "Skills & Employment",
+        "ministry": "",
+        "description": "The \"15 Days Skill Up-gradation Training\" scheme aims to provide skill training, safety, and hygiene education for building and other construction workers registered with the Andhra Pradesh Building and Other Construction Workers Welfare Board. ",
+        "benefits": "The \"15 Days Skill Up-gradation Training\" scheme aims to provide skill training, safety, and hygiene education for building and other construction workers registered with the Andhra Pradesh Building and Other Construction Workers Welfare Board. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Stipend",
+          "Construction Worker",
+          "Skill Upgradation",
+          "Training"
+        ],
+        "state": "Andhra Pradesh",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/15dsugt",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "JxezF5gB5uF80_MGFo_w",
+        "name": "Pradhan Mantri Jan Dhan Yojana",
+        "category": "Banking,Financial Services and Insurance",
+        "ministry": "Ministry Of Finance",
+        "description": "A National Mission for Financial Inclusion (NMFI), namely, Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched by the Prime Minister across the country on 28th August, 2014. It envisages to provide  universal banking services for every unbanked adult in the country.",
+        "benefits": "A National Mission for Financial Inclusion (NMFI), namely, Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched by the Prime Minister across the country on 28th August, 2014. It envisages to provide  universal banking services for every unbanked adult in the country.",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Jan Dhan",
+          "Bank",
+          "Chota Khata",
+          "Insurance"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pmjdy",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "xaG0F5gBXu-iUKXqEHRF",
+        "name": "Sub-mission On Agriculture Mechanization",
+        "category": "Agriculture,Rural & Environment",
+        "ministry": "Ministry Of Agriculture and Farmers Welfare",
+        "description": "The Sub-Mission on Agricultural Mechanization was launched in 2014-15 by the Ministry of Agriculture and Farmers’ Welfare. ",
+        "benefits": "The Sub-Mission on Agricultural Mechanization was launched in 2014-15 by the Ministry of Agriculture and Farmers’ Welfare. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Sub-Mission",
+          "Agriculture",
+          "Mechanization",
+          "SMAM"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/smam",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "i6KWR5wBXu-iUKXqfkfk",
+        "name": "Pradhan Mantri Shram Yogi Maan-dhan",
+        "category": "Social welfare & Empowerment",
+        "ministry": "Ministry Of Labour and Employment",
+        "description": "The scheme aims to provide old-age income security by offering monthly pension benefits to unorganized workers and their families. ",
+        "benefits": "The scheme aims to provide old-age income security by offering monthly pension benefits to unorganized workers and their families. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Pension",
+          "Unorganized Workers",
+          "Old Age",
+          "Family Pension"
+        ],
+        "state": "All",
+        "level": "Central",
+        "apply_link": "https://www.myscheme.gov.in/schemes/pm-sym",
+        "source": "myscheme.gov.in"
+      },
+      {
+        "id": "RKG7F5gBXu-iUKXq0nZK",
+        "name": "Skill Development Training - 15 Days Residential Skill Up-gradation Training Programme",
+        "category": "Social welfare & Empowerment",
+        "ministry": "",
+        "description": "The Telangana Building & Other Construction Workers Welfare Board offers a comprehensive 15-day residential skill up-gradation training program designed to enhance the skills of registered construction workers. ",
+        "benefits": "The Telangana Building & Other Construction Workers Welfare Board offers a comprehensive 15-day residential skill up-gradation training program designed to enhance the skills of registered construction workers. ",
+        "eligibility_text": [],
+        "documents": [],
+        "tags": [
+          "Financial Assistance",
+          "Training",
+          "Construction Worker",
+          "Skill Upgradation"
+        ],
+        "state": "Telangana",
+        "level": "State",
+        "apply_link": "https://www.myscheme.gov.in/schemes/sugtpctrcw-t",
+        "source": "myscheme.gov.in"
+      }
+    ]
+  }
+]
