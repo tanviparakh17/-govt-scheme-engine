@@ -234,18 +234,9 @@ export default function App() {
 
         {results && (
           <div>
-          {results.answer && (
-              <div style={{ marginBottom: 24 }}>
-                <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.6, margin: 0 }}>
-                  {results.answer
-                    .replace(/\*\*/g, "")
-                    .replace(/^\s*[-•]\s+/gm, "")}
-                </p>
-                <p style={{ fontSize: 12, color: "#6b7280", marginTop: 8 }}>
-                  Ye relevant schemes dikhata hai, eligibility nahi. Final details myscheme.gov.in par check karein.
-                </p>
-              </div>
-            )}
+            <p style={{ fontSize: 12, color: "#6b7280", marginTop: -8, marginBottom: 16 }}>
+              These are relevant schemes, not an eligibility check. Please verify the final details on myscheme.gov.in.
+            </p>
             <div style={styles.resultsHeader}>
               <span style={styles.resultsCount}>{results.count} scheme{results.count !== 1 ? "s" : ""} found</span>
               {results.count === 0 && <span style={styles.noResults}>No matching schemes. Try different values.</span>}
